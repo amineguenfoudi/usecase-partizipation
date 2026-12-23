@@ -1,174 +1,165 @@
 # Usecase Partizipation
 
-A concept for a city participation platform: a web app on which the residents of a mid-sized city (Herne is the example) find events that fit them, organise themselves in interest groups and talk to each other, with moderation that keeps the place safe for families and minors.
+Ein Konzept für eine städtische Beteiligungsplattform: eine Web-App, auf der die Einwohner einer mittelgroßen Stadt (Beispiel: Herne) passende Veranstaltungen finden, sich in Interessengruppen organisieren und miteinander austauschen – mit einer Moderation, die die Plattform für Familien und Jugendliche sicher hält.
 
-This page is the whole project on one page. It shows the work from the team's whiteboard, in the order it was made: user research, problem definition, idea selection, prototype and UML design. The board is in German; each section starts with a short English summary. There is no application code.
+Diese Seite ist das ganze Projekt auf einer Seite, in der Reihenfolge, in der es entstanden ist: Nutzerverstehen, Problemdefinition, Ideenauswahl, Prototyp und UML-Entwurf. Es gibt keinen Anwendungscode.
 
-**Contents**
+**Inhalt**
 
-1. [Understanding the users](#1-understanding-the-users) – personas and empathy maps
-2. [Problem definition and ideas](#2-problem-definition-and-ideas) – How Might We, Point of View, letter to grandma
-3. [Idea selection](#3-idea-selection) – Now-How-Wow matrix, paper sketch, AI moderation
-4. [Prototype](#4-prototype) – five wireframes, desktop and mobile
-5. [System design](#5-system-design) – class, use-case, sequence, state and activity diagrams
+1. [Nutzerverstehen](#1-nutzerverstehen) – Personas und Empathy Maps
+2. [Problemdefinition und Ideenfindung](#2-problemdefinition-und-ideenfindung) – How Might We, Point of View, Brief an Oma
+3. [Ideenauswahl](#3-ideenauswahl) – Now-How-Wow-Matrix, Papierskizze, KI-Moderation
+4. [Prototyp](#4-prototyp) – fünf Wireframes, Desktop und Mobil
+5. [Systementwurf](#5-systementwurf) – Klassen-, Use-Case-, Sequenz-, Zustands- und Aktivitätsdiagramme
 
 ---
 
-## 1. Understanding the users
+## 1. Nutzerverstehen
 
-Three personas stand for the people the platform has to work for: a single mother with little time, a teenager who wants more friends, and a senior IT administrator who ends up moderating the platform.
+Drei Personas stehen für die Menschen, für die die Plattform funktionieren muss: eine alleinerziehende Mutter mit wenig Zeit, eine Jugendliche, die sich mehr Freunde wünscht, und ein erfahrener IT-Administrator, der die Plattform moderiert.
 
 ### Personas
 
-**Karola**, 36, nurse and single mother
+**Karola**, 36, Krankenschwester und alleinerziehende Mutter
 
-![Persona Karola, parent](assets/board/persona-karola.svg)
+![Persona Karola, Elternteil](assets/board/persona-karola.svg)
 
-**Evelin**, 16, student
+**Evelin**, 16, Schülerin
 
-![Persona Evelin, teenager](assets/board/persona-evelin.svg)
+![Persona Evelin, Jugendliche](assets/board/persona-evelin.svg)
 
-**Frederick**, 53, senior IT administrator
+**Frederick**, 53, Senior IT-Administrator
 
-![Persona Frederick, IT administrator](assets/board/persona-frederick.svg)
+![Persona Frederick, IT-Mitarbeiter](assets/board/persona-frederick.svg)
 
-### Empathy maps
+### Empathy Maps
 
-What each persona hears, sees, says, does, thinks and feels.
+Was jede Persona hört, sieht, sagt, tut, denkt und fühlt.
 
-**Karola**
+![Empathy Map Karola](assets/board/empathy-karola.svg)
 
-![Empathy map for Karola](assets/board/empathy-karola.png)
+![Empathy Map Evelin](assets/board/empathy-evelin.svg)
 
-**Evelin**
-
-![Empathy map for Evelin](assets/board/empathy-evelin.png)
-
-**Frederick**
-
-![Empathy map for Frederick](assets/board/empathy-frederick.png)
+![Empathy Map Frederick](assets/board/empathy-frederick.svg)
 
 ---
 
-## 2. Problem definition and ideas
+## 2. Problemdefinition und Ideenfindung
 
-Each persona was turned into questions the platform must answer. For Karola and Frederick the team used the How-Might-We method, for Evelin the Point-of-View method. The red lines are the ideas found in brainstorming.
+Aus jeder Persona wurden Fragen abgeleitet, die die Plattform beantworten muss. Für Karola und Frederick mit der How-Might-We-Methode, für Evelin mit der Point-of-View-Methode. Unter jeder Frage stehen die Ideen aus dem Brainstorming.
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><a href="assets/board/hmw-karola.png"><img src="assets/board/hmw-karola.png" alt="How Might We for Karola"></a></td>
-    <td width="50%" valign="top"><a href="assets/board/hmw-frederick.png"><img src="assets/board/hmw-frederick.png" alt="How Might We for Frederick"></a></td>
-  </tr>
-  <tr>
-    <td align="center">How Might We: <b>Karola</b></td>
-    <td align="center">How Might We: <b>Frederick</b></td>
-  </tr>
-</table>
+### How Might We
 
-**Point of View: Evelin**
+![How Might We für Karola](assets/board/hmw-karola.svg)
 
-![Point of View for Evelin](assets/board/pov-evelin.png)
+![How Might We für Frederick](assets/board/hmw-frederick.svg)
 
-**Letter to grandma** – the idea explained so simply that anyone understands it.
+### Point of View
 
-![Letter to grandma](assets/board/letter-to-grandma.png)
+![Point of View für Evelin](assets/board/pov-evelin.svg)
+
+### Brief an Oma
+
+Die Idee so einfach erklärt, dass sie jeder versteht.
+
+![Brief an Oma](assets/board/letter-to-grandma.svg)
 
 ---
 
-## 3. Idea selection
+## 3. Ideenauswahl
 
-All ideas were sorted into a Now-How-Wow matrix: *Now* is familiar and easy to build, *How* is original but hard, *Wow* is original and feasible. The Wow ideas became the concept: residents organise themselves in groups with shared interests, events get threads, chat and forums, profiles are personal, and moderation is automated.
+Alle Ideen wurden in eine Now-How-Wow-Matrix einsortiert: *Now* ist bekannt und leicht umsetzbar, *How* ist originell, aber schwer umsetzbar, *Wow* ist originell und umsetzbar. Aus den Wow-Ideen wurde das Konzept: Die Einwohner organisieren sich in Gruppen mit ähnlichen Interessen, zu Veranstaltungen gibt es Threads, Chat und Foren, die Profile sind personalisiert und die Moderation ist automatisiert.
 
-![Now-How-Wow matrix](assets/board/now-how-wow-matrix.png)
+![Now-How-Wow-Matrix](assets/board/now-how-wow-matrix.svg)
 
-### First paper sketch
+### Erste Papierskizze
 
-The low-fidelity prototype of the home page: events on the left, forums and private chats on the right.
+Der Low-Fidelity-Prototyp der Startseite: links die Veranstaltungen, rechts Foren und private Chats.
 
-![Low-fidelity paper prototype](assets/board/lofi-sketch.jpg)
+![Low-Fidelity-Prototyp auf Papier](assets/board/lofi-sketch.jpg)
 
-### AI moderation
+### KI-Moderation
 
-Everything a user writes goes through a language model first. Unwanted content and content that users report go to a human moderator; content without problems is published.
+Alles, was ein Nutzer schreibt, läuft zuerst durch ein Sprachmodell. Unerwünschte Inhalte und Inhalte, die Nutzer melden, gehen an einen menschlichen Moderator; unproblematische Inhalte werden veröffentlicht.
 
-<img src="assets/board/ai-moderation-flow.png" alt="AI moderation flow" width="520">
-
----
-
-## 4. Prototype
-
-Five wireframes, each as a desktop page and as a mobile browser page.
-
-**Home**
-
-![Wireframe: home page](assets/board/wireframe-1-home.png)
-
-**Event detail**
-
-![Wireframe: event detail page](assets/board/wireframe-2-event-detail.png)
-
-**Forum detail**
-
-![Wireframe: forum detail page](assets/board/wireframe-3-forum-detail.png)
-
-**Chat detail**
-
-![Wireframe: chat detail page](assets/board/wireframe-4-chat-detail.png)
-
-**Profile**
-
-![Wireframe: profile page](assets/board/wireframe-5-profile.png)
+<img src="assets/board/ai-moderation-flow.png" alt="Ablauf der KI-Moderation" width="520">
 
 ---
 
-## 5. System design
+## 4. Prototyp
 
-The UML models of the platform. Click a diagram to open it in full size.
+Fünf Wireframes, jeweils als Desktop-Seite und als mobile Browser-Seite.
 
-### Class diagram
+**Hauptseite**
 
-Users with profiles, the city's event planners, events with comments, forums with posts, chats with messages, and the human and AI moderators.
+![Wireframe: Hauptseite](assets/board/wireframe-1-home.png)
 
-[![UML class diagram](assets/board/uml-class.png)](assets/board/uml-class.png)
+**Event-Detailseite**
 
-### Use cases
+![Wireframe: Event-Detailseite](assets/board/wireframe-2-event-detail.png)
 
-**Website functions** – what users and the city's event planners do.
+**Forum-Detailseite**
 
-[![Use-case diagram: website](assets/board/uml-usecase-website.png)](assets/board/uml-usecase-website.png)
+![Wireframe: Forum-Detailseite](assets/board/wireframe-3-forum-detail.png)
 
-**Moderation** – what the moderator and the AI moderator do.
+**Chat-Detailseite**
 
-[![Use-case diagram: moderation](assets/board/uml-usecase-moderation.png)](assets/board/uml-usecase-moderation.png)
+![Wireframe: Chat-Detailseite](assets/board/wireframe-4-chat-detail.png)
 
-### Sequence diagrams
+**Profilseite**
 
-**Reporting** – a user reports a message, comment, forum or post and the moderator checks it.
-
-[![Sequence diagram: reporting](assets/board/uml-sequence-report.png)](assets/board/uml-sequence-report.png)
-
-**Interacting with an event** – save, join, comment and rate.
-
-[![Sequence diagram: interacting with an event](assets/board/uml-sequence-event.png)](assets/board/uml-sequence-event.png)
-
-### State diagrams
-
-**Event** – planned, open, full, takes place or cancelled.
-
-[![State diagram: event](assets/board/uml-state-event.png)](assets/board/uml-state-event.png)
-
-**Application** – from the start page through login to events, comments and joining.
-
-[![State diagram: application](assets/board/uml-state-app.png)](assets/board/uml-state-app.png)
-
-### Activity diagram
-
-**Joining an event** – login, choosing an event, checking free places, joining and commenting.
-
-[![Activity diagram: joining an event](assets/board/uml-activity-join.png)](assets/board/uml-activity-join.png)
+![Wireframe: Profilseite](assets/board/wireframe-5-profile.png)
 
 ---
 
-## About
+## 5. Systementwurf
 
-A student team project from the winter term 2024/25. The personas are fictional. Maintained by Amine Guenfoudi.
+Die UML-Modelle der Plattform. Ein Klick auf ein Diagramm öffnet es in voller Größe.
+
+### Klassendiagramm
+
+Benutzer mit Profilen, die Veranstaltungsplaner der Stadt, Veranstaltungen mit Kommentaren, Foren mit Beiträgen, Chats mit Nachrichten sowie der menschliche Moderator und der KI-Moderator.
+
+[![UML-Klassendiagramm](assets/board/uml-class.png)](assets/board/uml-class.png)
+
+### Use-Case-Diagramme
+
+**Funktionalität Website** – was Benutzer und die Veranstaltungsplaner der Stadt tun.
+
+[![Use-Case-Diagramm: Website](assets/board/uml-usecase-website.png)](assets/board/uml-usecase-website.png)
+
+**Funktionalität Moderation** – was der Moderator und der KI-Moderator tun.
+
+[![Use-Case-Diagramm: Moderation](assets/board/uml-usecase-moderation.png)](assets/board/uml-usecase-moderation.png)
+
+### Sequenzdiagramme
+
+**Melden** – ein Benutzer meldet eine Nachricht, einen Kommentar, ein Forum oder einen Beitrag, und der Moderator prüft die Meldung.
+
+[![Sequenzdiagramm: Melden](assets/board/uml-sequence-report.png)](assets/board/uml-sequence-report.png)
+
+**Mit einer Veranstaltung interagieren** – speichern, Teilnahme anmelden, kommentieren und bewerten.
+
+[![Sequenzdiagramm: Mit einer Veranstaltung interagieren](assets/board/uml-sequence-event.png)](assets/board/uml-sequence-event.png)
+
+### Zustandsdiagramme
+
+**Veranstaltung** – geplant, offen, voll, findet statt oder abgesagt.
+
+[![Zustandsdiagramm: Veranstaltung](assets/board/uml-state-event.png)](assets/board/uml-state-event.png)
+
+**Anwendung** – von der Startseite über den Login zu Veranstaltungen, Kommentaren und Teilnahme.
+
+[![Zustandsdiagramm: Anwendung](assets/board/uml-state-app.png)](assets/board/uml-state-app.png)
+
+### Aktivitätsdiagramm
+
+**Teilnahme anmelden** – Login, Veranstaltung auswählen, freie Plätze prüfen, Teilnahme anmelden und kommentieren.
+
+[![Aktivitätsdiagramm: Teilnahme anmelden](assets/board/uml-activity-join.png)](assets/board/uml-activity-join.png)
+
+---
+
+## Über das Projekt
+
+Ein studentisches Teamprojekt aus dem Wintersemester 2024/25. Die Personas sind fiktiv. Gepflegt von Amine Guenfoudi.

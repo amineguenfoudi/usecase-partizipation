@@ -2,7 +2,7 @@
 
 A concept for a city participation platform: a web app on which the residents of a mid-sized city (Herne is the example) find events that fit them, organise themselves in interest groups and talk to each other, with moderation that keeps the place safe for families and minors.
 
-This page is the whole project on one page. It shows the original work from the team's whiteboard, in the order it was made: user research, problem definition, idea selection, prototype and UML design. The board is in German; each section starts with a short English summary. There is no application code.
+This page is the whole project on one page. It shows the work from the team's whiteboard, in the order it was made: user research, problem definition, idea selection, prototype and UML design. The board is in German; each section starts with a short English summary. There is no application code.
 
 **Contents**
 
@@ -20,20 +20,17 @@ Three personas stand for the people the platform has to work for: a single mothe
 
 ### Personas
 
-<table>
-  <tr>
-    <td width="33%" valign="top"><a href="assets/board/persona-karola.png"><img src="assets/board/persona-karola.png" alt="Persona Karola, parent"></a></td>
-    <td width="33%" valign="top"><a href="assets/board/persona-evelin.png"><img src="assets/board/persona-evelin.png" alt="Persona Evelin, teenager"></a></td>
-    <td width="33%" valign="top"><a href="assets/board/persona-frederick.png"><img src="assets/board/persona-frederick.png" alt="Persona Frederick, IT administrator"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Karola</b>, 36, nurse and single mother</td>
-    <td align="center"><b>Evelin</b>, 16, student</td>
-    <td align="center"><b>Frederick</b>, 53, senior IT administrator</td>
-  </tr>
-</table>
+**Karola**, 36, nurse and single mother
 
-Click a persona to open it in full size.
+![Persona Karola, parent](assets/board/persona-karola.svg)
+
+**Evelin**, 16, student
+
+![Persona Evelin, teenager](assets/board/persona-evelin.svg)
+
+**Frederick**, 53, senior IT administrator
+
+![Persona Frederick, IT administrator](assets/board/persona-frederick.svg)
 
 ### Empathy maps
 

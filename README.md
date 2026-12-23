@@ -1,108 +1,177 @@
-<p align="center">
-  <img src="assets/logo.svg" width="380" alt="Partizipation logo" />
-</p>
+# Usecase Partizipation
 
-<h1 align="center">Usecase Partizipation</h1>
+A concept for a city participation platform: a web app on which the residents of a mid-sized city (Herne is the example) find events that fit them, organise themselves in interest groups and talk to each other, with moderation that keeps the place safe for families and minors.
 
-<p align="center"><strong>Your city, together.</strong><br/>
-A concept for a city participation platform — from user research to UML.</p>
+This page is the whole project on one page. It shows the original work from the team's whiteboard, in the order it was made: user research, problem definition, idea selection, prototype and UML design. The board is in German; each section starts with a short English summary. There is no application code.
+
+**Contents**
+
+1. [Understanding the users](#1-understanding-the-users) – personas and empathy maps
+2. [Problem definition and ideas](#2-problem-definition-and-ideas) – How Might We, Point of View, letter to grandma
+3. [Idea selection](#3-idea-selection) – Now-How-Wow matrix, paper sketch, AI moderation
+4. [Prototype](#4-prototype) – five wireframes, desktop and mobile
+5. [System design](#5-system-design) – class, use-case, sequence, state and activity diagrams
 
 ---
 
-"Usecase Partizipation" is a product concept for a web platform on which the residents of a mid-sized city find events that fit them, organise themselves in interest groups, and talk to each other — with moderation that keeps the place safe for families and minors.
+## 1. Understanding the users
 
-This repository is the documentation of that concept. It contains **no application code**: it covers the design-thinking process, the prototype, and the software design.
+Three personas stand for the people the platform has to work for: a single mother with little time, a teenager who wants more friends, and a senior IT administrator who ends up moderating the platform.
 
-## The concept in 30 seconds
+### Personas
 
-| | |
-|---|---|
-| **Problem** | Parents with little time and teenagers with few contacts do not hear about what happens in their city, and a plain information page does not connect them with anyone. |
-| **Idea** | Events that find the user through interest profiles, with comments, forums and chats around them. |
-| **Safety** | An AI model checks every post first; doubtful content goes to a human moderator. Only people block people. |
-| **For the city** | Star ratings and feedback show planners what residents actually like. |
-| **Form** | A responsive web app — no install needed. |
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="assets/board/persona-karola.png"><img src="assets/board/persona-karola.png" alt="Persona Karola, parent"></a></td>
+    <td width="33%" valign="top"><a href="assets/board/persona-evelin.png"><img src="assets/board/persona-evelin.png" alt="Persona Evelin, teenager"></a></td>
+    <td width="33%" valign="top"><a href="assets/board/persona-frederick.png"><img src="assets/board/persona-frederick.png" alt="Persona Frederick, IT administrator"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Karola</b>, 36, nurse and single mother</td>
+    <td align="center"><b>Evelin</b>, 16, student</td>
+    <td align="center"><b>Frederick</b>, 53, senior IT administrator</td>
+  </tr>
+</table>
 
-## Read it in order
+Click a persona to open it in full size.
 
-| # | Phase | What is in it |
-|---|---|---|
-| 1 | [Discover](docs/01-discover.md) | Three personas with empathy maps: a single parent, a teenager, the city's IT administrator |
-| 2 | [Define](docs/02-define.md) | How-Might-We questions, point-of-view statements, the idea in one paragraph |
-| 3 | [Ideate](docs/03-ideate.md) | Now–How–Wow matrix, the selected concept, AI-assisted moderation |
-| 4 | [Prototype](docs/04-prototype.md) | From paper sketch to wireframes for five screens, desktop and mobile |
-| 5 | [System design](docs/05-system-design.md) | Use cases, domain model, sequence, state and activity diagrams |
-| – | [Visual identity](docs/brand.md) | Logo, colours, type, voice |
+### Empathy maps
 
-## A first look
+What each persona hears, sees, says, does, thinks and feels.
 
-**Home screen** — calendar, suggested events, forums and chats ([all screens](docs/04-prototype.md)):
+**Karola**
 
-![Home wireframe](assets/wireframes/01-home.svg)
+![Empathy map for Karola](assets/board/empathy-karola.png)
 
-**Moderation flow** ([details](docs/03-ideate.md#ai-assisted-moderation)):
+**Evelin**
 
-```mermaid
-flowchart LR
-    U["User posts"] --> AI{"AI check"}
-    AI -- ok --> W["Published"]
-    AI -- doubtful --> M["Moderator"]
-    R["User report"] --> M
-    M -- fine --> W
-    M -- rejected --> N["Author notified"]
-```
+![Empathy map for Evelin](assets/board/empathy-evelin.png)
 
-**Core of the domain model** ([full model](docs/05-system-design.md#domain-model)):
+**Frederick**
 
-```mermaid
-classDiagram
-    direction LR
-    CityEventPlanner --|> User
-    User "1" -- "1" UserProfile
-    CityEventPlanner "0..1" -- "0..n" Event : publishes
-    User "0..n" -- "0..n" Event : joins
-    User "0..n" -- "0..n" Forum : member of
-    User "1..n" -- "0..n" Chat
-    Event "1" *-- "0..n" Comment
-    Forum "1" *-- "0..n" Post
-    Chat "1" *-- "0..n" Message
-    AiModerator "1" -- "0..n" Event : watches
-    AiModerator "1" -- "0..n" Forum : watches
-    AiModerator --> Moderator : escalates to
-```
+![Empathy map for Frederick](assets/board/empathy-frederick.png)
 
-## Repository layout
+---
 
-```text
-.
-├── README.md
-├── docs/
-│   ├── 01-discover.md        personas and empathy maps
-│   ├── 02-define.md          problem framing
-│   ├── 03-ideate.md          idea selection and concept
-│   ├── 04-prototype.md       wireframes
-│   ├── 05-system-design.md   UML models
-│   └── brand.md              visual identity
-└── assets/
-    ├── logo.svg
-    ├── personas/             persona avatars
-    └── wireframes/           five screens, desktop + mobile
-```
+## 2. Problem definition and ideas
 
-All diagrams are [Mermaid](https://mermaid.js.org) code blocks inside the Markdown files. GitHub renders them directly; to change one, edit the text.
+Each persona was turned into questions the platform must answer. For Karola and Frederick the team used the How-Might-We method, for Evelin the Point-of-View method. The red lines are the ideas found in brainstorming.
 
-## Open questions
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="assets/board/hmw-karola.png"><img src="assets/board/hmw-karola.png" alt="How Might We for Karola"></a></td>
+    <td width="50%" valign="top"><a href="assets/board/hmw-frederick.png"><img src="assets/board/hmw-frederick.png" alt="How Might We for Frederick"></a></td>
+  </tr>
+  <tr>
+    <td align="center">How Might We: <b>Karola</b></td>
+    <td align="center">How Might We: <b>Frederick</b></td>
+  </tr>
+</table>
 
-- **Getting the first users.** The research left "how do we win Karola as a user?" unanswered. Schools, daycare centres and sports clubs are the obvious channels.
-- **Identity checks.** Verifying identities at sign-up protects minors but raises the entry barrier and privacy questions.
-- **Reaching people without an app.** E-mail digests are simple; a messenger bot reaches more people but depends on a third party.
-- **Model quality.** The AI check needs German-language training data and a measured false-positive rate before it decides anything on its own.
-- **Funding.** City budget or sponsoring. Selling user data was ruled out.
+**Point of View: Evelin**
+
+![Point of View for Evelin](assets/board/pov-evelin.png)
+
+**Letter to grandma** – the idea explained so simply that anyone understands it.
+
+![Letter to grandma](assets/board/letter-to-grandma.png)
+
+---
+
+## 3. Idea selection
+
+All ideas were sorted into a Now-How-Wow matrix: *Now* is familiar and easy to build, *How* is original but hard, *Wow* is original and feasible. The Wow ideas became the concept: residents organise themselves in groups with shared interests, events get threads, chat and forums, profiles are personal, and moderation is automated.
+
+![Now-How-Wow matrix](assets/board/now-how-wow-matrix.png)
+
+### First paper sketch
+
+The low-fidelity prototype of the home page: events on the left, forums and private chats on the right.
+
+![Low-fidelity paper prototype](assets/board/lofi-sketch.jpg)
+
+### AI moderation
+
+Everything a user writes goes through a language model first. Unwanted content and content that users report go to a human moderator; content without problems is published.
+
+<img src="assets/board/ai-moderation-flow.png" alt="AI moderation flow" width="520">
+
+---
+
+## 4. Prototype
+
+Five wireframes, each as a desktop page and as a mobile browser page.
+
+**Home**
+
+![Wireframe: home page](assets/board/wireframe-1-home.png)
+
+**Event detail**
+
+![Wireframe: event detail page](assets/board/wireframe-2-event-detail.png)
+
+**Forum detail**
+
+![Wireframe: forum detail page](assets/board/wireframe-3-forum-detail.png)
+
+**Chat detail**
+
+![Wireframe: chat detail page](assets/board/wireframe-4-chat-detail.png)
+
+**Profile**
+
+![Wireframe: profile page](assets/board/wireframe-5-profile.png)
+
+---
+
+## 5. System design
+
+The UML models of the platform. Click a diagram to open it in full size.
+
+### Class diagram
+
+Users with profiles, the city's event planners, events with comments, forums with posts, chats with messages, and the human and AI moderators.
+
+[![UML class diagram](assets/board/uml-class.png)](assets/board/uml-class.png)
+
+### Use cases
+
+**Website functions** – what users and the city's event planners do.
+
+[![Use-case diagram: website](assets/board/uml-usecase-website.png)](assets/board/uml-usecase-website.png)
+
+**Moderation** – what the moderator and the AI moderator do.
+
+[![Use-case diagram: moderation](assets/board/uml-usecase-moderation.png)](assets/board/uml-usecase-moderation.png)
+
+### Sequence diagrams
+
+**Reporting** – a user reports a message, comment, forum or post and the moderator checks it.
+
+[![Sequence diagram: reporting](assets/board/uml-sequence-report.png)](assets/board/uml-sequence-report.png)
+
+**Interacting with an event** – save, join, comment and rate.
+
+[![Sequence diagram: interacting with an event](assets/board/uml-sequence-event.png)](assets/board/uml-sequence-event.png)
+
+### State diagrams
+
+**Event** – planned, open, full, takes place or cancelled.
+
+[![State diagram: event](assets/board/uml-state-event.png)](assets/board/uml-state-event.png)
+
+**Application** – from the start page through login to events, comments and joining.
+
+[![State diagram: application](assets/board/uml-state-app.png)](assets/board/uml-state-app.png)
+
+### Activity diagram
+
+**Joining an event** – login, choosing an event, checking free places, joining and commenting.
+
+[![Activity diagram: joining an event](assets/board/uml-activity-join.png)](assets/board/uml-activity-join.png)
+
+---
 
 ## About
 
-The concept was developed in the winter term 2024/25 by a student team in a software-engineering course, using the city of Herne as the example. The personas are fictional.
-
-This repository is a reworked edition: translated into English, given its own visual identity, with all diagrams redrawn as text and several modelling errors corrected (see the [change list](docs/05-system-design.md#changes-to-the-first-draft)). Course material and the original working board are not part of it.
-
-Maintained by Amine Guenfoudi.
+A student team project from the winter term 2024/25. The personas are fictional. Maintained by Amine Guenfoudi.

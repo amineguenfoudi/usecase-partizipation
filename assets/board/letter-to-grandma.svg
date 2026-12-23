@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 524" width="1200" height="524" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" role="img" aria-label="Letter to Grandma · Die Idee in einfachen Worten – Brief an Oma">
-<title>Letter to Grandma · Die Idee in einfachen Worten – Brief an Oma</title>
-<defs><clipPath id="page"><rect width="1200" height="524" rx="28"/></clipPath></defs><g clip-path="url(#page)">
-<rect width="1200" height="524" fill="#FAF7F2"/><rect width="1200" height="150" fill="#14213D"/>
-<text x="48" y="58" font-size="13" fill="#FFFFFF" font-weight="700" letter-spacing="1.4">LETTER TO GRANDMA · DIE IDEE IN EINFACHEN WORTEN</text>
-<text x="46" y="108" font-size="44" fill="#FFFFFF" font-weight="700">Brief an Oma</text>
-<rect x="48.0" y="190.0" width="1104.0" height="290.0" rx="16" fill="#FFFFFF" stroke="#E4DED3"/>
-<text x="78.0" y="286.0" font-size="110" fill="#FF6B4A" font-weight="700" text-anchor="start">„</text>
-<text x="152.0" y="264.0" font-size="21" fill="#14213D" font-weight="400" text-anchor="start">Wir entwickeln eine App, die verschiedene Veranstaltungen für Jugendliche und Kinder auflistet. Nutzer</text>
-<text x="152.0" y="298.0" font-size="21" fill="#14213D" font-weight="400" text-anchor="start">sollen die Möglichkeit bekommen, Bilder und Nachrichten an den Beiträgen der Veranstaltungen</text>
-<text x="152.0" y="332.0" font-size="21" fill="#14213D" font-weight="400" text-anchor="start">anzufügen. Diese Events und Beiträge sollen wiederum mit bis zu 5 Sternen bewertet werden können.</text>
-<text x="152.0" y="366.0" font-size="21" fill="#14213D" font-weight="400" text-anchor="start">Außerdem sollen Nachhilfeangebote aufgelistet werden. Mitarbeiter der Stadt Herne sollen dann sehen</text>
-<text x="152.0" y="400.0" font-size="21" fill="#14213D" font-weight="400" text-anchor="start">können, was den Jugendlichen und Kindern der Stadt gefällt und was ihnen nicht gefällt.</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 384" width="1200" height="384" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Brief an Oma">
+<title>Brief an Oma</title>
+<rect x="0.5" y="0.5" width="1199" height="383" rx="20" fill="#f7f4ee" stroke="#1f1b16" stroke-opacity="0.1"/>
+<text x="48" y="64" font-size="12" fill="#7b7266" font-family="ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace">Letter to Grandma</text>
+<text x="1152" y="64" font-size="12" fill="#7b7266" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace">10 / 11</text>
+<text x="48" y="116" font-size="32" fill="#1f1b16" font-weight="600">Brief an Oma</text>
+<line x1="48" y1="144" x2="1152" y2="144" stroke="#1f1b16" stroke-opacity="0.1"/>
+<rect x="48" y="176" width="2" height="160" rx="0" fill="#c2410c"/>
+<text x="72" y="198" font-size="20" fill="#1f1b16">Wir entwickeln eine App, die verschiedene Veranstaltungen für Jugendliche und Kinder auflistet. Nutzer</text>
+<text x="72" y="230" font-size="20" fill="#1f1b16">sollen die Möglichkeit bekommen, Bilder und Nachrichten an den Beiträgen der Veranstaltungen</text>
+<text x="72" y="262" font-size="20" fill="#1f1b16">anzufügen. Diese Events und Beiträge sollen wiederum mit bis zu 5 Sternen bewertet werden können.</text>
+<text x="72" y="294" font-size="20" fill="#1f1b16">Außerdem sollen Nachhilfeangebote aufgelistet werden. Mitarbeiter der Stadt Herne sollen dann sehen</text>
+<text x="72" y="326" font-size="20" fill="#1f1b16">können, was den Jugendlichen und Kindern der Stadt gefällt und was ihnen nicht gefällt.</text>
+</svg>

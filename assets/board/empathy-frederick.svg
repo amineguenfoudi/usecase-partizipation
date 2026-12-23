@@ -1,105 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1352" width="1200" height="1352" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" role="img" aria-label="Empathy Map – Frederick">
-<title>Empathy Map – Frederick</title>
-<defs><clipPath id="page"><rect width="1200" height="1352" rx="28"/></clipPath></defs><g clip-path="url(#page)">
-<rect width="1200" height="1352" fill="#FAF7F2"/><rect width="1200" height="150" fill="#14213D"/>
-<text x="48" y="58" font-size="13" fill="#FFFFFF" font-weight="700" letter-spacing="1.4">EMPATHY MAP</text>
-<text x="46" y="108" font-size="44" fill="#FFFFFF" font-weight="700">Frederick</text>
-<rect x="48.0" y="190.0" width="542.0" height="322.5" rx="16" fill="#FFFFFF" stroke="#E4DED3"/>
-<rect x="68.0" y="212.0" width="4.0" height="16.0" rx="2" fill="#14213D"/>
-<text x="82.0" y="226.0" font-size="13" fill="#14213D" font-weight="700" text-anchor="start" letter-spacing="1.4">MIT WEM FÜHLEN WIR MIT?</text>
-<circle cx="76.0" cy="253.0" r="3.5" fill="#14213D"/>
-<text x="90.0" y="258.0" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Frederick, 53 Jahre, Senior</text>
-<circle cx="76.0" cy="281.7" r="3.5" fill="#14213D"/>
-<text x="90.0" y="286.7" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Rolle: IT-Administrator</text>
-<circle cx="76.0" cy="310.4" r="3.5" fill="#14213D"/>
-<text x="90.0" y="315.4" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Rolle: Vater</text>
-<circle cx="76.0" cy="339.2" r="3.5" fill="#14213D"/>
-<text x="90.0" y="344.2" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Rolle: Mentor</text>
-<circle cx="76.0" cy="367.9" r="3.5" fill="#14213D"/>
-<text x="90.0" y="372.9" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Situation: Sucht immer nach neuen Hobbys und probiert Neues aus.</text>
-<text x="90.0" y="395.6" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Er möchte Arbeit und Leben im Gleichgewicht halten, hat aber</text>
-<text x="90.0" y="418.3" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">meistens nicht genug Zeit für die Familie.</text>
-<circle cx="76.0" cy="442.0" r="3.5" fill="#14213D"/>
-<text x="90.0" y="447.0" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Situation: Muss bei neuen Technologien auf dem Laufenden</text>
-<text x="90.0" y="469.8" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">bleiben. Er will ein Vorbild für seine jüngeren Kollegen sein.</text>
-<rect x="610.0" y="190.0" width="542.0" height="322.5" rx="16" fill="#FFFFFF" stroke="#E4DED3"/>
-<rect x="630.0" y="212.0" width="4.0" height="16.0" rx="2" fill="#14213D"/>
-<text x="644.0" y="226.0" font-size="13" fill="#14213D" font-weight="700" text-anchor="start" letter-spacing="1.4">WAS MUSS ER TUN?</text>
-<circle cx="638.0" cy="253.0" r="3.5" fill="#14213D"/>
-<text x="652.0" y="258.0" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Mehr Zeit mit den Kindern</text>
-<circle cx="638.0" cy="281.7" r="3.5" fill="#14213D"/>
-<text x="652.0" y="286.7" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">In der Informationstechnologie auf dem neuesten Stand sein</text>
-<circle cx="638.0" cy="310.4" r="3.5" fill="#14213D"/>
-<text x="652.0" y="315.4" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Vorbild für die jüngeren Mitarbeiter sein</text>
-<circle cx="638.0" cy="339.2" r="3.5" fill="#14213D"/>
-<text x="652.0" y="344.2" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Neue Hobbys finden</text>
-<circle cx="638.0" cy="367.9" r="3.5" fill="#14213D"/>
-<text x="652.0" y="372.9" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Gesünder leben</text>
-<rect x="48.0" y="532.5" width="542.0" height="248.3" rx="16" fill="#FFFFFF" stroke="#E4DED3"/>
-<rect x="68.0" y="554.5" width="4.0" height="16.0" rx="2" fill="#14213D"/>
-<text x="82.0" y="568.5" font-size="13" fill="#14213D" font-weight="700" text-anchor="start" letter-spacing="1.4">WAS SIEHT ER?</text>
-<circle cx="76.0" cy="595.5" r="3.5" fill="#14213D"/>
-<text x="90.0" y="600.5" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Andere Väter, die mehr Zeit mit ihren Kindern verbringen</text>
-<circle cx="76.0" cy="624.2" r="3.5" fill="#14213D"/>
-<text x="90.0" y="629.2" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Freunde, die von neuen Orten erzählen, die sie am Wochenende</text>
-<text x="90.0" y="651.9" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">gesehen haben</text>
-<circle cx="76.0" cy="675.6" r="3.5" fill="#14213D"/>
-<text x="90.0" y="680.6" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Leute, die Zeit haben, neue Hobbys auszuprobieren</text>
-<circle cx="76.0" cy="704.4" r="3.5" fill="#14213D"/>
-<text x="90.0" y="709.4" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Videos über neue Technologien</text>
-<circle cx="76.0" cy="733.1" r="3.5" fill="#14213D"/>
-<text x="90.0" y="738.1" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Kaffeemaschine</text>
-<rect x="610.0" y="532.5" width="542.0" height="248.3" rx="16" fill="#FFFFFF" stroke="#E4DED3"/>
-<rect x="630.0" y="554.5" width="4.0" height="16.0" rx="2" fill="#14213D"/>
-<text x="644.0" y="568.5" font-size="13" fill="#14213D" font-weight="700" text-anchor="start" letter-spacing="1.4">WAS HÖRT ER?</text>
-<circle cx="638.0" cy="595.5" r="3.5" fill="#14213D"/>
-<text x="652.0" y="600.5" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Kollegen: reden über das neue Café um die Ecke</text>
-<circle cx="638.0" cy="624.2" r="3.5" fill="#14213D"/>
-<text x="652.0" y="629.2" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Kollegen: reden über das Spiel von gestern Abend</text>
-<circle cx="638.0" cy="652.9" r="3.5" fill="#14213D"/>
-<text x="652.0" y="657.9" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Freunde: reden über die Einschulung ihrer Kinder</text>
-<rect x="48.0" y="800.8" width="542.0" height="265.0" rx="16" fill="#FFFFFF" stroke="#E4DED3"/>
-<rect x="68.0" y="822.8" width="4.0" height="16.0" rx="2" fill="#14213D"/>
-<text x="82.0" y="836.8" font-size="13" fill="#14213D" font-weight="700" text-anchor="start" letter-spacing="1.4">WAS SAGT ER?</text>
-<circle cx="76.0" cy="863.8" r="3.5" fill="#14213D"/>
-<text x="90.0" y="868.8" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">„Manchmal bin ich von der Arbeit frustriert.“</text>
-<circle cx="76.0" cy="892.5" r="3.5" fill="#14213D"/>
-<text x="90.0" y="897.5" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">„Die Kinder wachsen auf, ohne gute Erinnerungen mit mir zu</text>
-<text x="90.0" y="920.2" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">haben.“</text>
-<circle cx="76.0" cy="944.0" r="3.5" fill="#14213D"/>
-<text x="90.0" y="949.0" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">„Alle schauen zu mir auf und warten darauf, dass ich ihnen ständig</text>
-<text x="90.0" y="971.7" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">etwas beibringe.“</text>
-<circle cx="76.0" cy="995.4" r="3.5" fill="#14213D"/>
-<text x="90.0" y="1000.4" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">„Ich wünschte, es gäbe Aktivitäten in der Nähe, bei denen ich</text>
-<text x="90.0" y="1023.1" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">mich wenigstens erholen kann.“</text>
-<rect x="610.0" y="800.8" width="542.0" height="265.0" rx="16" fill="#FFFFFF" stroke="#E4DED3"/>
-<rect x="630.0" y="822.8" width="4.0" height="16.0" rx="2" fill="#14213D"/>
-<text x="644.0" y="836.8" font-size="13" fill="#14213D" font-weight="700" text-anchor="start" letter-spacing="1.4">WAS TUT ER?</text>
-<circle cx="638.0" cy="863.8" r="3.5" fill="#14213D"/>
-<text x="652.0" y="868.8" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Schaut YouTube-Videos über Cybersecurity-News</text>
-<circle cx="638.0" cy="892.5" r="3.5" fill="#14213D"/>
-<text x="652.0" y="897.5" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Geht einkaufen</text>
-<circle cx="638.0" cy="921.2" r="3.5" fill="#14213D"/>
-<text x="652.0" y="926.2" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Liest den Kindern eine Gutenachtgeschichte vor</text>
-<circle cx="638.0" cy="950.0" r="3.5" fill="#14213D"/>
-<text x="652.0" y="955.0" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Sieht sich neue Kameras im Internet an</text>
-<text x="48.0" y="1115.8" font-size="13" fill="#14213D" font-weight="700" text-anchor="start" letter-spacing="1.4">WAS DENKT UND FÜHLT ER?</text>
-<rect x="48.0" y="1135.8" width="542.0" height="168.2" rx="16" fill="#FFF6E0" stroke="#E4DED3"/>
-<rect x="68.0" y="1157.8" width="4.0" height="16.0" rx="2" fill="#14213D"/>
-<text x="82.0" y="1171.8" font-size="13" fill="#14213D" font-weight="700" text-anchor="start" letter-spacing="1.4">PAINS</text>
-<circle cx="76.0" cy="1198.8" r="3.5" fill="#14213D"/>
-<text x="90.0" y="1203.8" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Druck im Job</text>
-<circle cx="76.0" cy="1227.6" r="3.5" fill="#14213D"/>
-<text x="90.0" y="1232.6" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Keine Freizeit</text>
-<circle cx="76.0" cy="1256.3" r="3.5" fill="#14213D"/>
-<text x="90.0" y="1261.3" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Gesundheitliche Probleme</text>
-<rect x="610.0" y="1135.8" width="542.0" height="168.2" rx="16" fill="#FFF6E0" stroke="#E4DED3"/>
-<rect x="630.0" y="1157.8" width="4.0" height="16.0" rx="2" fill="#14213D"/>
-<text x="644.0" y="1171.8" font-size="13" fill="#14213D" font-weight="700" text-anchor="start" letter-spacing="1.4">GAINS</text>
-<circle cx="638.0" cy="1198.8" r="3.5" fill="#14213D"/>
-<text x="652.0" y="1203.8" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Der Beste in seinem Beruf sein</text>
-<circle cx="638.0" cy="1227.6" r="3.5" fill="#14213D"/>
-<text x="652.0" y="1232.6" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Gute Kontakte in seinem Fachgebiet</text>
-<circle cx="638.0" cy="1256.3" r="3.5" fill="#14213D"/>
-<text x="652.0" y="1261.3" font-size="16" fill="#14213D" font-weight="400" text-anchor="start">Versucht, ein guter Vater zu sein</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1216" width="1200" height="1216" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Empathy Map Frederick">
+<title>Empathy Map Frederick</title>
+<rect x="0.5" y="0.5" width="1199" height="1215" rx="20" fill="#f7f4ee" stroke="#1f1b16" stroke-opacity="0.1"/>
+<text x="48" y="64" font-size="12" fill="#7b7266" font-family="ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace">Empathy Map</text>
+<text x="1152" y="64" font-size="12" fill="#7b7266" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace">06 / 11</text>
+<text x="48" y="116" font-size="32" fill="#1f1b16" font-weight="600">Frederick</text>
+<line x1="48" y1="144" x2="1152" y2="144" stroke="#1f1b16" stroke-opacity="0.1"/>
+<text x="48" y="192" font-size="14" fill="#1f1b16" font-weight="600">Mit wem fühlen wir mit?</text>
+<rect x="50" y="221" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="228" font-size="15" fill="#1f1b16">Frederick, 53 Jahre, Senior</text>
+<rect x="50" y="249" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="256" font-size="15" fill="#1f1b16">Rolle: IT-Administrator</text>
+<rect x="50" y="277" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="284" font-size="15" fill="#1f1b16">Rolle: Vater</text>
+<rect x="50" y="305" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="312" font-size="15" fill="#1f1b16">Rolle: Mentor</text>
+<rect x="50" y="333" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="340" font-size="15" fill="#1f1b16">Situation: Sucht immer nach neuen Hobbys und probiert Neues aus. Er möchte</text>
+<text x="64" y="364" font-size="15" fill="#1f1b16">Arbeit und Leben im Gleichgewicht halten, hat aber meistens nicht genug Zeit</text>
+<text x="64" y="388" font-size="15" fill="#1f1b16">für die Familie.</text>
+<rect x="50" y="409" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="416" font-size="15" fill="#1f1b16">Situation: Muss bei neuen Technologien auf dem Laufenden bleiben. Er will</text>
+<text x="64" y="440" font-size="15" fill="#1f1b16">ein Vorbild für seine jüngeren Kollegen sein.</text>
+<text x="616" y="192" font-size="14" fill="#1f1b16" font-weight="600">Was muss er tun?</text>
+<rect x="618" y="221" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="632" y="228" font-size="15" fill="#1f1b16">Mehr Zeit mit den Kindern</text>
+<rect x="618" y="249" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="632" y="256" font-size="15" fill="#1f1b16">In der Informationstechnologie auf dem neuesten Stand sein</text>
+<rect x="618" y="277" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="632" y="284" font-size="15" fill="#1f1b16">Vorbild für die jüngeren Mitarbeiter sein</text>
+<rect x="618" y="305" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="632" y="312" font-size="15" fill="#1f1b16">Neue Hobbys finden</text>
+<rect x="618" y="333" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="632" y="340" font-size="15" fill="#1f1b16">Gesünder leben</text>
+<line x1="48" y1="472" x2="1152" y2="472" stroke="#1f1b16" stroke-opacity="0.1"/>
+<text x="48" y="512" font-size="14" fill="#1f1b16" font-weight="600">Was sieht er?</text>
+<rect x="50" y="541" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="548" font-size="15" fill="#1f1b16">Andere Väter, die mehr Zeit mit ihren Kindern verbringen</text>
+<rect x="50" y="569" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="576" font-size="15" fill="#1f1b16">Freunde, die von neuen Orten erzählen, die sie am Wochenende gesehen</text>
+<text x="64" y="600" font-size="15" fill="#1f1b16">haben</text>
+<rect x="50" y="621" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="628" font-size="15" fill="#1f1b16">Leute, die Zeit haben, neue Hobbys auszuprobieren</text>
+<rect x="50" y="649" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="656" font-size="15" fill="#1f1b16">Videos über neue Technologien</text>
+<rect x="50" y="677" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="684" font-size="15" fill="#1f1b16">Kaffeemaschine</text>
+<text x="616" y="512" font-size="14" fill="#1f1b16" font-weight="600">Was hört er?</text>
+<rect x="618" y="541" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="632" y="548" font-size="15" fill="#1f1b16">Kollegen: reden über das neue Café um die Ecke</text>
+<rect x="618" y="569" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="632" y="576" font-size="15" fill="#1f1b16">Kollegen: reden über das Spiel von gestern Abend</text>
+<rect x="618" y="597" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="632" y="604" font-size="15" fill="#1f1b16">Freunde: reden über die Einschulung ihrer Kinder</text>
+<line x1="48" y1="716" x2="1152" y2="716" stroke="#1f1b16" stroke-opacity="0.1"/>
+<text x="48" y="756" font-size="14" fill="#1f1b16" font-weight="600">Was sagt er?</text>
+<rect x="50" y="785" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="792" font-size="15" fill="#1f1b16">„Manchmal bin ich von der Arbeit frustriert.“</text>
+<rect x="50" y="813" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="820" font-size="15" fill="#1f1b16">„Die Kinder wachsen auf, ohne gute Erinnerungen mit mir zu haben.“</text>
+<rect x="50" y="841" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="848" font-size="15" fill="#1f1b16">„Alle schauen zu mir auf und warten darauf, dass ich ihnen ständig etwas</text>
+<text x="64" y="872" font-size="15" fill="#1f1b16">beibringe.“</text>
+<rect x="50" y="893" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="64" y="900" font-size="15" fill="#1f1b16">„Ich wünschte, es gäbe Aktivitäten in der Nähe, bei denen ich mich</text>
+<text x="64" y="924" font-size="15" fill="#1f1b16">wenigstens erholen kann.“</text>
+<text x="616" y="756" font-size="14" fill="#1f1b16" font-weight="600">Was tut er?</text>
+<rect x="618" y="785" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="632" y="792" font-size="15" fill="#1f1b16">Schaut YouTube-Videos über Cybersecurity-News</text>
+<rect x="618" y="813" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="632" y="820" font-size="15" fill="#1f1b16">Geht einkaufen</text>
+<rect x="618" y="841" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="632" y="848" font-size="15" fill="#1f1b16">Liest den Kindern eine Gutenachtgeschichte vor</text>
+<rect x="618" y="869" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="632" y="876" font-size="15" fill="#1f1b16">Sieht sich neue Kameras im Internet an</text>
+<line x1="48" y1="956" x2="1152" y2="956" stroke="#1f1b16" stroke-opacity="0.1"/>
+<text x="48" y="996" font-size="14" fill="#1f1b16" font-weight="600">Was denkt und fühlt er?</text>
+<rect x="48" y="1012" width="536" height="156" rx="12" fill="#efe9df"/>
+<text x="68" y="1048" font-size="14" fill="#1f1b16" font-weight="600">Pains</text>
+<rect x="70" y="1077" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="84" y="1084" font-size="15" fill="#1f1b16">Druck im Job</text>
+<rect x="70" y="1105" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="84" y="1112" font-size="15" fill="#1f1b16">Keine Freizeit</text>
+<rect x="70" y="1133" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="84" y="1140" font-size="15" fill="#1f1b16">Gesundheitliche Probleme</text>
+<rect x="616" y="1012" width="536" height="156" rx="12" fill="#efe9df"/>
+<text x="636" y="1048" font-size="14" fill="#1f1b16" font-weight="600">Gains</text>
+<rect x="638" y="1077" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="652" y="1084" font-size="15" fill="#1f1b16">Der Beste in seinem Beruf sein</text>
+<rect x="638" y="1105" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="652" y="1112" font-size="15" fill="#1f1b16">Gute Kontakte in seinem Fachgebiet</text>
+<rect x="638" y="1133" width="4" height="4" rx="1" fill="#7b7266"/>
+<text x="652" y="1140" font-size="15" fill="#1f1b16">Versucht, ein guter Vater zu sein</text>
+</svg>
